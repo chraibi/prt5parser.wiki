@@ -1,2 +1,2 @@
 - [Stadium exit](https://github.com/chraibi/ptr5parser/wiki/Stadium-exit).
-- IMO tests: 
+- [IMO tests](https://github.com/chraibi/ptr5parser/wiki/IMO-tests)
