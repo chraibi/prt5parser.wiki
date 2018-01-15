@@ -20,3 +20,6 @@
   ![](https://github.com/chraibi/ptr5parser/blob/master/prt5_files/IMO/pngs/CompTest9b_0001.png)
   ![](https://github.com/chraibi/ptr5parser/blob/master/prt5_files/IMO/pngs/CompTest9c_0001.png)
   ![](https://github.com/chraibi/ptr5parser/blob/master/prt5_files/IMO/pngs/CompTest9d_0001.png)
+ ![](https://github.com/chraibi/ptr5parser/blob/master/prt5_files/IMO/pngs/CompTest10_0001.png)
+ ![](https://github.com/chraibi/ptr5parser/blob/master/prt5_files/IMO/pngs/CompTest10B_0001.png)
+ ![](https://github.com/chraibi/ptr5parser/blob/master/prt5_files/IMO/pngs/CompTest11_0001.png)
