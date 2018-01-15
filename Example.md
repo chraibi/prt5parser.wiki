@@ -8,5 +8,4 @@ txt-file [MU.txt](https://github.com/chraibi/ptr5parser/blob/master/ptr5_files/M
 
 ## Visualization of txt-file
 
-![GIF](https://github.com/chraibi/ptr5parser/blob/master/ptr5_files/MU.gif)
-
+![GIF](https://github.com/chraibi/ptr5parser/blob/master/prt5_files/MU.gif)
