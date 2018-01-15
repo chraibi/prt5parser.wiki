@@ -1,4 +1,4 @@
 - [Stadium exit](https://github.com/chraibi/ptr5parser/wiki/Stadium-exit).
 - [IMO tests](https://github.com/chraibi/ptr5parser/wiki/IMO-tests)
-- [Corridor]()
-- [Bottleneck]()
+- [Corridor](https://github.com/chraibi/ptr5parser/wiki/Corridor)
+- [Bottleneck](https://github.com/chraibi/ptr5parser/wiki/Bottleneck)
